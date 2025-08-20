@@ -1,0 +1,6 @@
+@excelreader_HostAddress = http://localhost:5094
+
+GET {{excelreader_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

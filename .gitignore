@@ -1,0 +1,74 @@
+# .NET Build Outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.deps.json
+*.runtimeconfig.json
+
+# Project Files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# NuGet Packages
+packages/
+*.nupkg
+*.nuspec
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Runtime & Temporary Files
+*.tmp
+*.temp
+*.log
+logs/
+temp/
+
+# Excel Files (Test Data)
+*.xlsx
+*.xls
+excel-files/
+test-data/
+
+# Docker & Container Files
+.dockerignore
+docker-compose.override.yml
+
+# Configuration & Secrets
+appsettings.Production.json
+appsettings.Staging.json
+*.Development.json
+secrets.json
+.env
+.env.local
+
+# Generated Files
+*.GeneratedMSBuildEditorConfig.editorconfig
+*.GlobalUsings.g.cs
+*.AssemblyInfo.cs
+*.AssemblyAttributes.cs
+*.assets.cache
+*.csproj.AssemblyReference.cache
+*.csproj.CoreCompileInputs.cache
+*.csproj.FileListAbsolute.txt
+*.genruntimeconfig.cache
+*.nugget.dgspec.json
+*.nugget.g.props
+*.nugget.g.targets
+project.assets.json
+project.nuget.cache
